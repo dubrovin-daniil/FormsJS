@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/style.css">
+    <title>Forms</title>
+</head>
+<body>
+    <h2>Ex1</h2><br>
+    <div class="ex1" style="width: fit-content; background-color: beige; padding: 10px;">
+        <form id="formEx1" method="post" action="/registration">
+            <label for="login">Your login:</label>
+            <input type="text" name="login" id="login" required>
+            <label for="passwd">Your password:</label>
+            <input type="password" name="password" id="passwd" required>
+            <div class="rememberme">
+                <label for="remember">Remember me</label>
+                <input name="rememberme" type="checkbox" value="remember" id="rememberCheck">
+            </div>
+            <button type="submit" id="signinBtn">Sign In</button>
+            <a href="/forgotpassword">Forgot password?</a>
+        </form>
+    </div>
+    <h2>Ex2</h2><br>
+    <div class="ex2" style="width: fit-content; background-color: beige; padding: 10px;">
+        <form id="formEx2" method="post" action="/authorisation">
+            <div class="containerEx2">
+                <div>
+                    <label for="email">Your email:</label>
+                    <input type="email" name="email" id="email" required>
+                    <label for="login">Your login:</label>
+                    <input type="text" name="login" id="login" required>
+                </div>
+                <div>
+                    <label for="passwd">Your password:</label>
+                    <input type="password" name="password" id="passwd" required>
+                    <label for="passwdrepeat">Repeat password:</label>
+                    <input type="password" name="passwdrepeat" id="passwdrepeat" required>
+                </div>
+            </div>
+            <button type="submit" id="signupBtn">Sign Up</button>
+        </form>
+    </div>
+    <h2>Ex3</h2><br>
+    <div class="ex3" style="width: fit-content; background-color: beige; padding: 10px;">
+        <form id="formEx3" method="post" action="/userdata">
+            <div>
+                <label for="firstname">Firstname:</label>
+                <input type="text" id="firstname" name="fn" required>
+                <label for="lastname">Lastname:</label>
+                <input type="text" id="lastname" name="ln" required>
+            </div>
+            <div>
+                <label for="birthday">Birthday:</label>
+                <input type="date" id="birthday" name="birthday" required>
+                
+                <label>Gender:</label>
+                <input type="radio" id="genderMale" name="gender" value="Male" checked>
+                <label for="genderMale">Male</label>      
+                <input type="radio" id="genderFemale" name="gender" value="Female">
+                <label for="genderFemale">Female</label>
+            </div>
+            <div>
+                <label for="country">Country:</label>
+                <select id="country" name="country">
+                    <option value=""></option>
+                    <option value="Ukraine">Ukraine</option>
+                    <option value="Canada">Canada</option>
+                    <option value="USA">USA</option>
+                </select>
+                <label for="city">City:</label>
+                <select id="city" name="city">
+                    <option value=""></option>
+                    <option value="Kyiv">Kyiv</option>
+                    <option value="Toronto">Toronto</option>
+                    <option value="New York">New York</option>
+                </select>
+            </div>
+            <div>
+                <label>Skills:</label>
+                <input type="checkbox" name="skills[]" value="HTML" id="skillHTML"> <label for="skillHTML">HTML</label>
+                <input type="checkbox" name="skills[]" value="CSS" id="skillCSS"> <label for="skillCSS">CSS</label>
+                <input type="checkbox" name="skills[]" value="JS" id="skillJS"> <label for="skillJS">JS</label>
+                <input type="checkbox" name="skills[]" value="PHP" id="skillPHP"> <label for="skillPHP">PHP</label>
+                <input type="checkbox" name="skills[]" value="C++" id="skillCPP"> <label for="skillCPP">C++</label>
+                <input type="checkbox" name="skills[]" value="JAVA" id="skillJava"> <label for="skillJava">JAVA</label>
+                <input type="checkbox" name="skills[]" value="C#" id="skillCS"> <label for="skillCS">C#</label>
+            </div>
+            <button type="submit" class="saveBtn">Save</button>
+        </form>
+        <div id="resultContainer" style="display: none; width: fit-content; background-color: beige; padding: 10px;">
+            <h3>Result:</h3>
+            <table style="border-collapse: collapse; width: 300px; background-color: white;">
+                <tr><td style="padding: 5px;">Firstname</td><td id="resFn" style="padding: 5px;"></td></tr>
+                <tr><td style="padding: 5px;">Lastname</td><td id="resLn" style="padding: 5px;"></td></tr>
+                <tr><td style="padding: 5px;">Birthday</td><td id="resBirthday" style="padding: 5px;"></td></tr>
+                <tr><td style="padding: 5px;">Gender</td><td id="resGender" style="padding: 5px;"></td></tr>
+                <tr><td style="padding: 5px;">Country</td><td id="resCountry" style="padding: 5px;"></td></tr>
+                <tr><td style="padding: 5px;">City</td><td id="resCity" style="padding: 5px;"></td></tr>
+                <tr><td style="padding: 5px;">Skills</td><td id="resSkills" style="padding: 5px;"></td></tr>
+            </table>
+        </div>
+    </div>
+    <h2>Ex4</h2>
+    <div class="ex4" style="width: fit-content; background-color: beige; padding: 10px;">
+        <form id="formEx4" method="post" action="/colorpalette">
+            <div class="pallete">
+                <div class="color">
+                    <label for="inputR">R</label>
+                    <input type="number" id="inputR" name="r" min="0" max="255" required>
+                </div>
+                <div class="color">
+                    <label for="inputG">G</label>
+                    <input type="number" id="inputG" name="g" min="0" max="255" required>
+                </div>
+                <div class="color">
+                    <label for="inputB">B</label>
+                    <input type="number" id="inputB" name="b" min="0" max="255" required>
+                </div>
+            </div>
+            <button type="submit" class="addColorBtn">Add color</button>
+        </form>
+    </div>
+    <div id="paletteContainer"></div>
+    <h2>Ex5</h2>
+    <div class="ex5" style="width: fit-content; background-color: beige; padding: 10px;">
+        <div class="allQuestions">
+            <h3>All questions:</h3>
+            <div id="questionsList"></div>
+        </div>
+        <h3>Add new question:</h3>
+        <form id="formEx5" method="post" action="/questions">
+            <div>
+                <label for="questionText">Question:</label>
+                <input type="text" id="questionText" name="question" required>
+            </div>
+            <div>
+                <label for="correctAnswer">Correct answer:</label>
+                <input type="text" id="correctAnswer" name="correct" required>
+            </div>
+            <div>
+                <label for="wrongAnswer">Wrong answer:</label>
+                <input type="text" id="wrongAnswer" name="wrong" required>
+            </div>
+            <button type="submit" class="addQuestionBtn">Add</button>
+        </form>
+    </div>
+    <script src="/script.js"></script>
+</body>
+</html>

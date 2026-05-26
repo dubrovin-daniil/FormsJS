@@ -1,0 +1,115 @@
+#formEx1 {
+    display: flex; 
+    flex-direction: column;
+    gap: 0.5em;
+}
+
+#formEx1 input {
+    border-radius: 5px;
+}
+
+#formEx2 {
+    display: flex; 
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+#formEx2 input {
+    border-radius: 5px;
+}
+
+.containerEx2 {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5em;
+    justify-content: space-between;
+}
+
+#formEx3 {
+    display: flex; 
+    flex-direction: column;
+    gap: 1.5em;
+}
+
+#formEx3 input {
+    border-radius: 5px;
+}
+
+.pallete {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.color {
+    border: 1px solid #adadad;
+    background-color: #fff;
+    padding: 2px 5px;
+    display: flex;
+    align-items: center;
+}
+
+.color input {
+    width: 50px;
+    border: none;
+    outline: none;
+    text-align: center;
+}
+
+.addColorBtn {
+    width: 100%;
+}
+
+#paletteContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    background-color: beige;
+    padding: 10px;
+}
+
+.colorCard {
+    display: flex;
+    align-items: center;
+    border: 1px solid #adadad;
+    padding: 5px;
+    gap: 10px;
+}
+
+.colorBox {
+    width: 30px;
+    height: 30px;
+}
+
+.colorText {
+    font-size: 12px;
+}
+
+.allQuestions {
+    margin-bottom: 15px;
+}
+
+.questionItem .qQnswer {
+    margin-left: 10px;
+}
+
+#formEx5 div {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+#formEx5 input {
+    width: 300px;
+    padding: 3px 5px;
+    border: 1px solid #adadad;
+    border-radius: 3px;
+    outline: none;
+}
+
+.addQuestionBtn {
+    width: 100%;
+    padding: 5px;
+    background-color: #e0e0e0;
+    border: 1px solid #adadad;
+    margin-top: 5px;
+}
